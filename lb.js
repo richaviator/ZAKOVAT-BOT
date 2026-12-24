@@ -14,6 +14,7 @@ SUBJ[0].d=Array.from({length:100},(_,i)=>{let q,a,x,y;
  else if(i%4==2){x=r(31,99);q=x+"²";a=x*x}
  else{y=r(13,40);x=r(14,70);q=x*y+" ÷ "+y;a=x}
  return{q:q+" = ?",a:String(a),P:[a+10,a-10,a+2,a-2,a+20].map(String)}});
+SUBJ.push({k:"korean",n:"Koreys tili",e:"🇰🇷",d:set("안녕하세요=salom,감사합니다=rahmat,죄송합니다=kechirasiz,네=ha,아니요=yo‘q,물=suv,밥=ovqat,집=uy,학교=maktab,학생=o‘quvchi,선생님=o‘qituvchi,친구=do‘st,가족=oila,어머니=ona,아버지=ota,책=kitob,연필=qalam,책상=parta,의자=stul,문=eshik,창문=deraza,시간=vaqt,오늘=bugun,내일=ertaga,어제=kecha,아침=tong,저녁=kechqurun,밤=tun,해=quyosh,달=oy,별=yulduz,하늘=osmon,바다=dengiz,산=tog‘,강=daryo,나무=daraxt,꽃=gul,개=it,고양이=mushuk,새=qush,물고기=baliq,사과=olma,빵=non,우유=sut,고기=go‘sht,돈=pul,시장=bozor,병원=shifoxona,은행=bank,자동차=mashina,기차=poyezd,비행기=samolyot,길=yo‘l,도시=shahar,나라=mamlakat,사람=odam,이름=ism,일=ish,사랑=muhabbat,행복=baxt,크다=katta,작다=kichik,좋다=yaxshi,나쁘다=yomon,많다=ko‘p,적다=kam,덥다=issiq,춥다=sovuq,가다=bormoq,오다=kelmoq,먹다=yemoq,마시다=ichmoq,자다=uxlamoq,보다=ko‘rmoq,듣다=eshitmoq,말하다=gapirmoq,읽다=o‘qimoq,쓰다=yozmoq")});
 if(S.v!==2){S.v=2;S.seen={};save()}
 let AC;
 const ding=ok=>{try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();AC.resume();(ok?[880,1320,1760]:[220,160]).forEach((f,i)=>{const o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+i*.11;o.frequency.value=f;g.gain.setValueAtTime(.25,t);g.gain.exponentialRampToValueAtTime(.001,t+.5);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+.5)})}catch(e){}};
